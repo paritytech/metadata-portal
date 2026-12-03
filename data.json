@@ -423,18 +423,8 @@
     "base58prefix": 42,
     "logo": "bridge-hub-westend",
     "decimals": 12,
-    "liveMetaVersion": 1026000,
-    "metadataQr": {
-      "version": 1026000,
-      "file": {
-        "path": "qr/westend-bridge-hub-westend_metadata_1026000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xe6a26749d79792fefa0f9760b41df67da2bf25266843f8e719132202e34af757"
-        }
-      }
-    },
+    "liveMetaVersion": 1026001,
+    "metadataQr": null,
     "latestMetadata": "qr/westend-bridge-hub-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-bridge-hub-westend_specs.png",
@@ -452,18 +442,8 @@
     "base58prefix": 42,
     "logo": "collectives-westend",
     "decimals": 12,
-    "liveMetaVersion": 1026000,
-    "metadataQr": {
-      "version": 1026000,
-      "file": {
-        "path": "qr/westend-collectives-westend_metadata_1026000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x1e7d32d2016a685f9db5ba77fa57cc78e7c9053836df6ac529cc13dde52912d3"
-        }
-      }
-    },
+    "liveMetaVersion": 1026001,
+    "metadataQr": null,
     "latestMetadata": "qr/westend-collectives-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-collectives-westend_specs.png",
@@ -481,18 +461,8 @@
     "base58prefix": 42,
     "logo": "coretime-westend",
     "decimals": 12,
-    "liveMetaVersion": 1026000,
-    "metadataQr": {
-      "version": 1026000,
-      "file": {
-        "path": "qr/westend-coretime-westend_metadata_1026000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x65a8e4359a2879ef72af1e0c1a53f125cbe686a7d88aba3e7ffa3457eff651e2"
-        }
-      }
-    },
+    "liveMetaVersion": 1026001,
+    "metadataQr": null,
     "latestMetadata": "qr/westend-coretime-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-coretime-westend_specs.png",
@@ -510,18 +480,8 @@
     "base58prefix": 42,
     "logo": "people-westend",
     "decimals": 12,
-    "liveMetaVersion": 1026000,
-    "metadataQr": {
-      "version": 1026000,
-      "file": {
-        "path": "qr/westend-people-westend_metadata_1026000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xb5ee1dc04226732a2aec4fd35ec47fb748ef1a6ea7ca9388e7b19e28c51a156c"
-        }
-      }
-    },
+    "liveMetaVersion": 1026001,
+    "metadataQr": null,
     "latestMetadata": "qr/westend-people-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-people-westend_specs.png",

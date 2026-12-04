@@ -8,18 +8,8 @@
     "base58prefix": 0,
     "logo": "polkadot",
     "decimals": 10,
-    "liveMetaVersion": 2006000,
-    "metadataQr": {
-      "version": 2006000,
-      "file": {
-        "path": "qr/polkadot_metadata_2006000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xea56a40a17f333cf306cf198989acc0d480e4f85e0333ba906a760efc0909592"
-        }
-      }
-    },
+    "liveMetaVersion": 2007000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot_specs.png",

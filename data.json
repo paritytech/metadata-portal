@@ -212,7 +212,17 @@
     "logo": "kusama",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x65a13c6c3f4dc6c5fac7f5ab5f5ae24149b74afe414cf430dd4f000fe25045df"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama_specs.png",
@@ -231,7 +241,17 @@
     "logo": "statemine",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama-statemine_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xd8f02446cb784f58be5a844a2caee42030f12c63d5ed2b310f28e43228f03118"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama-statemine_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-statemine_specs.png",
@@ -250,7 +270,17 @@
     "logo": "bridge-hub-kusama",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama-bridge-hub-kusama_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x54f2828f29b2ed8d87d67337f21869057f7cfef2b758683718b77a99e4971277"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama-bridge-hub-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-bridge-hub-kusama_specs.png",
@@ -269,7 +299,17 @@
     "logo": "coretime-kusama",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama-coretime-kusama_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xd231e3bdaf550c2c2d705562d7fdfedc1d954d40170ea622913f79bc271ba172"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama-coretime-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-coretime-kusama_specs.png",
@@ -288,7 +328,17 @@
     "logo": "encointer-parachain",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama-encointer-parachain_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xf2234a8b49942a0b1431931be277b7d2ba99164e8f5442f115ab9bb55f6780f0"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama-encointer-parachain_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-encointer-parachain_specs.png",
@@ -307,7 +357,17 @@
     "logo": "people-kusama",
     "decimals": 12,
     "liveMetaVersion": 2007000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007000,
+      "file": {
+        "path": "qr/kusama-people-kusama_metadata_2007000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xd6de58fc50426d4016498ce7b2d63ce46f51d90e463e98970613953582b9047b"
+        }
+      }
+    },
     "latestMetadata": "qr/kusama-people-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-people-kusama_specs.png",
@@ -326,7 +386,17 @@
     "logo": "westend",
     "decimals": 12,
     "liveMetaVersion": 1026001,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026001,
+      "file": {
+        "path": "qr/westend_metadata_1026001.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x5f8343a1210799835e77e508b0aab01ef2feea278ce36334e40887da7118230a"
+        }
+      }
+    },
     "latestMetadata": "qr/westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend_specs.png",
@@ -345,7 +415,17 @@
     "logo": "westmint",
     "decimals": 12,
     "liveMetaVersion": 1026002,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026002,
+      "file": {
+        "path": "qr/westend-westmint_metadata_1026002.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x2dc200bf328954aa48f444621e68e4eecb26a0ec1280c747a52ab55e55cfb8f4"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-westmint_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-westmint_specs.png",
@@ -364,7 +444,17 @@
     "logo": "bridge-hub-westend",
     "decimals": 12,
     "liveMetaVersion": 1026001,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026001,
+      "file": {
+        "path": "qr/westend-bridge-hub-westend_metadata_1026001.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x6f33dbb51abe4482077af65b4125c0c14c5a90592aff8e9ba23cdddf49091804"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-bridge-hub-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-bridge-hub-westend_specs.png",
@@ -383,7 +473,17 @@
     "logo": "collectives-westend",
     "decimals": 12,
     "liveMetaVersion": 1026001,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026001,
+      "file": {
+        "path": "qr/westend-collectives-westend_metadata_1026001.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x767f2a3843f76c094d905d6d04e79b76dd1a568cc4c03b34aa6398b3518dcfb7"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-collectives-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-collectives-westend_specs.png",
@@ -402,7 +502,17 @@
     "logo": "coretime-westend",
     "decimals": 12,
     "liveMetaVersion": 1026001,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026001,
+      "file": {
+        "path": "qr/westend-coretime-westend_metadata_1026001.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x5e25397d0b8b9dbe225a2715a7e29ed2c6aa3a17d42271b42866095243b3771e"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-coretime-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-coretime-westend_specs.png",
@@ -421,7 +531,17 @@
     "logo": "people-westend",
     "decimals": 12,
     "liveMetaVersion": 1026001,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026001,
+      "file": {
+        "path": "qr/westend-people-westend_metadata_1026001.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x17424a65e250af8193674341a77f49f7c0342acc80a14b21c7b352b1f4f487cf"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-people-westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-people-westend_specs.png",

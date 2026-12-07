@@ -414,18 +414,8 @@
     "base58prefix": 42,
     "logo": "westmint",
     "decimals": 12,
-    "liveMetaVersion": 1026002,
-    "metadataQr": {
-      "version": 1026002,
-      "file": {
-        "path": "qr/westend-westmint_metadata_1026002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x2dc200bf328954aa48f444621e68e4eecb26a0ec1280c747a52ab55e55cfb8f4"
-        }
-      }
-    },
+    "liveMetaVersion": 1026003,
+    "metadataQr": null,
     "latestMetadata": "qr/westend-westmint_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-westmint_specs.png",

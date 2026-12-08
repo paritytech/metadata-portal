@@ -415,7 +415,17 @@
     "logo": "westmint",
     "decimals": 12,
     "liveMetaVersion": 1026003,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 1026003,
+      "file": {
+        "path": "qr/westend-westmint_metadata_1026003.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x1d26b7dc4a3bec8f99e1e4d7217abb7adf27168e9d425957df2acee9010256e4"
+        }
+      }
+    },
     "latestMetadata": "qr/westend-westmint_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend-westmint_specs.png",

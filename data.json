@@ -230,18 +230,8 @@
     "base58prefix": 2,
     "logo": "statemine",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama-statemine_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xd8f02446cb784f58be5a844a2caee42030f12c63d5ed2b310f28e43228f03118"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama-statemine_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-statemine_specs.png",
@@ -259,18 +249,8 @@
     "base58prefix": 2,
     "logo": "bridge-hub-kusama",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama-bridge-hub-kusama_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x54f2828f29b2ed8d87d67337f21869057f7cfef2b758683718b77a99e4971277"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama-bridge-hub-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-bridge-hub-kusama_specs.png",
@@ -288,18 +268,8 @@
     "base58prefix": 2,
     "logo": "coretime-kusama",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama-coretime-kusama_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xd231e3bdaf550c2c2d705562d7fdfedc1d954d40170ea622913f79bc271ba172"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama-coretime-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-coretime-kusama_specs.png",
@@ -317,18 +287,8 @@
     "base58prefix": 2,
     "logo": "encointer-parachain",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama-encointer-parachain_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xf2234a8b49942a0b1431931be277b7d2ba99164e8f5442f115ab9bb55f6780f0"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama-encointer-parachain_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-encointer-parachain_specs.png",
@@ -346,18 +306,8 @@
     "base58prefix": 2,
     "logo": "people-kusama",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama-people-kusama_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xd6de58fc50426d4016498ce7b2d63ce46f51d90e463e98970613953582b9047b"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama-people-kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama-people-kusama_specs.png",

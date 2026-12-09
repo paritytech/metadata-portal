@@ -211,18 +211,8 @@
     "base58prefix": 2,
     "logo": "kusama",
     "decimals": 12,
-    "liveMetaVersion": 2007000,
-    "metadataQr": {
-      "version": 2007000,
-      "file": {
-        "path": "qr/kusama_metadata_2007000.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x65a13c6c3f4dc6c5fac7f5ab5f5ae24149b74afe414cf430dd4f000fe25045df"
-        }
-      }
-    },
+    "liveMetaVersion": 2007001,
+    "metadataQr": null,
     "latestMetadata": "qr/kusama_metadata_latest.apng",
     "specsQr": {
       "path": "qr/kusama_specs.png",

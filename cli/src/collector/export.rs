@@ -50,7 +50,7 @@ pub(crate) fn export_specs(config: &AppConfig, fetcher: impl Fetcher) -> Result<
         let pointer_to_latest_meta = update_pointer_to_latest_metadata(
             metadata_qrs
                 .first()
-                .context(format!("No metadata QRs for {}", &chain.name))?,
+                .context(format!("No metadata QRs for {}", chain.name))?,
         )?;
         export_specs.insert(
             chain.portal_id(),

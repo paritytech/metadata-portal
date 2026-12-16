@@ -67,7 +67,17 @@
     "logo": "bridge-hub-polkadot",
     "decimals": 10,
     "liveMetaVersion": 2007002,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2007002,
+      "file": {
+        "path": "qr/polkadot-bridge-hub-polkadot_metadata_2007002.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xbe39b597a3395e03e85a67b56ba701a289abdac6976395b48b74d22978f21979"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-bridge-hub-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-bridge-hub-polkadot_specs.png",

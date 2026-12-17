@@ -385,18 +385,8 @@
     "base58prefix": 42,
     "logo": "westend",
     "decimals": 12,
-    "liveMetaVersion": 1026001,
-    "metadataQr": {
-      "version": 1026001,
-      "file": {
-        "path": "qr/westend_metadata_1026001.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x5f8343a1210799835e77e508b0aab01ef2feea278ce36334e40887da7118230a"
-        }
-      }
-    },
+    "liveMetaVersion": 1027000,
+    "metadataQr": null,
     "latestMetadata": "qr/westend_metadata_latest.apng",
     "specsQr": {
       "path": "qr/westend_specs.png",

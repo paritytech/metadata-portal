@@ -27,18 +27,8 @@
     "base58prefix": 0,
     "logo": "statemint",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-statemint_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x145d85902d392e0b33c7cdea799aa42f7e516004a31f74a618add9fccc56ab3e"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-statemint_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-statemint_specs.png",
@@ -56,18 +46,8 @@
     "base58prefix": 0,
     "logo": "bridge-hub-polkadot",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-bridge-hub-polkadot_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xbe39b597a3395e03e85a67b56ba701a289abdac6976395b48b74d22978f21979"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-bridge-hub-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-bridge-hub-polkadot_specs.png",
@@ -85,18 +65,8 @@
     "base58prefix": 0,
     "logo": "collectives",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-collectives_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x9cf2fe3e9df891a5e4018a874f2d9422a3b5669339ec6d034a935984c17da566"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-collectives_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-collectives_specs.png",
@@ -114,18 +84,8 @@
     "base58prefix": 0,
     "logo": "coretime-polkadot",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-coretime-polkadot_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x743a2d4b24ba5dd88a85aa16b13c3b77676a576df6be2809ad85854dd86591af"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-coretime-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-coretime-polkadot_specs.png",
@@ -143,18 +103,8 @@
     "base58prefix": 0,
     "logo": "people-polkadot",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-people-polkadot_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0x8e0be1f798b7a439066b22f37cee944dcf219da05b1d5f54c2fa08f0ac9580b8"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-people-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-people-polkadot_specs.png",
@@ -172,18 +122,8 @@
     "base58prefix": 0,
     "logo": "bulletin-polkadot",
     "decimals": 10,
-    "liveMetaVersion": 2007002,
-    "metadataQr": {
-      "version": 2007002,
-      "file": {
-        "path": "qr/polkadot-bulletin-polkadot_metadata_2007002.apng",
-        "signedBy": "Parity",
-        "source": {
-          "type": "Rpc",
-          "block": "0xd1e4fc03872d9840b02b8fddeb77100629b996117b7182ea1212f5e7bc18144b"
-        }
-      }
-    },
+    "liveMetaVersion": 2008000,
+    "metadataQr": null,
     "latestMetadata": "qr/polkadot-bulletin-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-bulletin-polkadot_specs.png",

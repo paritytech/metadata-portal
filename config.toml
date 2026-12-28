@@ -160,7 +160,6 @@ relay_chain = "paseo"
 name = "people-paseo"
 title = "People"
 rpc_endpoint = [
-    "wss://rpc.interweb-it.com/people-paseo",
     "wss://people-paseo.gatotech.network",
     "wss://people-paseo.rotko.net",
 ]

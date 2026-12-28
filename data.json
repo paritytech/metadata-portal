@@ -541,7 +541,7 @@
   "paseo-people-paseo": {
     "title": "paseo People",
     "color": "#000000",
-    "rpcEndpoint": "wss://rpc.interweb-it.com/people-paseo",
+    "rpcEndpoint": "wss://people-paseo.gatotech.network",
     "genesisHash": "0xe6c30d6e148f250b887105237bcaa5cb9f16dd203bf7b5b9d4f1da7387cb86ec",
     "unit": "PAS",
     "base58prefix": 42,

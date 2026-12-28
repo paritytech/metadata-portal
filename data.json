@@ -9,7 +9,17 @@
     "logo": "polkadot",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x59e8a8ed010b3130076fa61ff6703f47719479e33a17ce7c9e2fa3ce6a60ee8a"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot_specs.png",
@@ -28,7 +38,17 @@
     "logo": "statemint",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-statemint_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xb2f62f0144b4830dfd080436543839ff704f303aa99442e6c1284720e0d0c7ae"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-statemint_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-statemint_specs.png",
@@ -47,7 +67,17 @@
     "logo": "bridge-hub-polkadot",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-bridge-hub-polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x6f85b23c1903e38ac24d72b3c4c6b12f1c3f211c1b45e0fd21aee15281ee92d4"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-bridge-hub-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-bridge-hub-polkadot_specs.png",
@@ -66,7 +96,17 @@
     "logo": "collectives",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-collectives_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x1fb776b0bb57e733566b579f5868e2b17e8634ac0a408caf7ec6aed157834f45"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-collectives_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-collectives_specs.png",
@@ -85,7 +125,17 @@
     "logo": "coretime-polkadot",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-coretime-polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0xcdc1501b4b9de7bba0fea4915a90b8e14a13fd01836e58dfd0951efcf1c7df8c"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-coretime-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-coretime-polkadot_specs.png",
@@ -104,7 +154,17 @@
     "logo": "people-polkadot",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-people-polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x423ab294ff98649432ffc370a8311da21e4deba90f6815bbffa3d5a8394b217a"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-people-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-people-polkadot_specs.png",
@@ -123,7 +183,17 @@
     "logo": "bulletin-polkadot",
     "decimals": 10,
     "liveMetaVersion": 2008000,
-    "metadataQr": null,
+    "metadataQr": {
+      "version": 2008000,
+      "file": {
+        "path": "qr/polkadot-bulletin-polkadot_metadata_2008000.apng",
+        "signedBy": "Parity",
+        "source": {
+          "type": "Rpc",
+          "block": "0x2a0d37f527dee4d07626967df5638cfc558490ec82d3030504c5e9c48635e476"
+        }
+      }
+    },
     "latestMetadata": "qr/polkadot-bulletin-polkadot_metadata_latest.apng",
     "specsQr": {
       "path": "qr/polkadot-bulletin-polkadot_specs.png",

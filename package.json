@@ -6,7 +6,7 @@
   "dependencies": {
     "@headlessui/react": "^1.7.10",
     "@heroicons/react": "^2.0.14",
-    "@polkadot/extension-dapp": "^0.44.8",
+    "@polkadot/extension-dapp": "^0.64.1",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^14.4.3",
